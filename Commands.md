@@ -1,0 +1,48 @@
+**GHub** provides the following commands:
+* [`reauthorize`](#REAUTHORIZE)
+* [`cd`](#CD)
+* [`ls`](#LS)
+* [`cat`](#CAT)
+* [`clone`](#CLONE)
+* [`clear`](#CLEAR)
+* [`exit`](#EXIT)
+* [`help`](#HELP)
+
+## REAUTHORIZE
+The `reauthorize` command performs the OAuth procedure again.
+
+## CD
+The `cd` command is used to navigate through GitHub. Its usage depends on the current context.
+
+|Context|Usage|Action|
+|---|---|---|
+|root|`cd <user_tab>`|Go to a user's tab (ex: repos, stars, followers, following)|
+|user|`cd <user_tab>`|Go to a user's tab (ex: repos, stars, followers, following)|
+|repos|`cd <repo_name>`|Go to a repository|
+|repo|`cd <dir_name>`|Go to a directory in a repository|
+|stars|`cd <repo_name>`|Go to a repository|
+|followers|`cd <username>`|Go to a user's profile who is following the current user|
+|following|`cd <username>`|Go to a user's profile who is followed by the current user|
+|**any context**|`cd user <username>`|Go to any user's profile|
+|**any context**|`cd ..`|Go to the precious location|
+
+## LS
+The `ls command is used to list all the items in the current location.
+
+## CAT
+The `cat` command can be used only in the `repo` context. It is used to show the contents of a file.<br>
+Usage: `cat <filename>`
+
+## CLONE
+This command is used to clone a repo. Its usage depends on the context.<br>
+In **any context** it can be used as `clone <repo_fullname> <clone_dir>` (ex: `clone BBloggsbott/ghub ~/gitClones`). This will clone the repo to the `clone_dir`.<br>
+In the `repo` context, it can also be used as `clone <clone_dir>` it will clone the current repo to the `clone_dir`.
+
+## CLEAR
+This command is used to clear the GHub's screen. Similar to `clear` in Linux and `cls` in Windows.
+
+## EXIT
+This command is used to Quit GHub.
+
+## HELP
+In **any context** it can be used to show GHub's help. Also, all the commands have a help built into them. The command's help can be seen by passing `help` as an argument to the command (`<command> help`). Example: `ls help`
