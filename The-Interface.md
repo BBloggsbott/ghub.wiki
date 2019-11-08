@@ -10,7 +10,7 @@ ghub:repo BBloggsbott/ghub>
 ```
 
 ## Context
-The context specifies the type of the current `location`. It also determines the functionality of some commands.<br>
+The context specifies the type of the current `location`. It also determines the functionality of some [commands](https://github.com/BBloggsbott/ghub/wiki/Commands).<br>
 GHub has the following contexts:
 * `root` - the current location is in the profile of the user who is logged into GHub.
 * `user` - the current location is in a user's profile.
