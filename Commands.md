@@ -12,7 +12,7 @@
 The `reauthorize` command performs the OAuth procedure again.
 
 ## CD
-The `cd` command is used to navigate through GitHub. Its usage depends on the current context.
+The `cd` command is used to navigate through GitHub. Its usage depends on the current [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).
 
 |Context|Usage|Action|
 |---|---|---|
@@ -25,18 +25,19 @@ The `cd` command is used to navigate through GitHub. Its usage depends on the cu
 |following|`cd <username>`|Go to a user's profile who is followed by the current user|
 |**any context**|`cd user <username>`|Go to any user's profile|
 |**any context**|`cd ..`|Go to the precious location|
+|**any context**|`cd`|Go to the profile of the logged-in user|
 
 ## LS
 The `ls command is used to list all the items in the current location.
 
 ## CAT
-The `cat` command can be used only in the `repo` context. It is used to show the contents of a file.<br>
+The `cat` command can be used only in the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context). It is used to show the contents of a file.<br>
 Usage: `cat <filename>`
 
 ## CLONE
-This command is used to clone a repo. Its usage depends on the context.<br>
+This command is used to clone a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
 In **any context** it can be used as `clone <repo_fullname> <clone_dir>` (ex: `clone BBloggsbott/ghub ~/gitClones`). This will clone the repo to the `clone_dir`.<br>
-In the `repo` context, it can also be used as `clone <clone_dir>` it will clone the current repo to the `clone_dir`.
+In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `clone <clone_dir>` it will clone the current repo to the `clone_dir`.
 
 ## CLEAR
 This command is used to clear the GHub's screen. Similar to `clear` in Linux and `cls` in Windows.
