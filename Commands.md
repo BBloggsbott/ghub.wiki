@@ -24,6 +24,7 @@ The `cd` command is used to navigate through GitHub. Its usage depends on the cu
 |followers|`cd <username>`|Go to a user's profile who is following the current user|
 |following|`cd <username>`|Go to a user's profile who is followed by the current user|
 |**any context**|`cd user <username>`|Go to any user's profile|
+|**any context**|`cd repo <username>`|Go to any repository|
 |**any context**|`cd ..`|Go to the precious location|
 |**any context**|`cd`|Go to the profile of the logged-in user|
 
