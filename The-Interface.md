@@ -19,3 +19,4 @@ GHub has the following contexts:
 * `followers` - the current location is in a user's followers tab
 * `following` - the current location is in a user's following tab
 * `repo` - the current location is inside a repository
+* `notifications` - *Available only if installed from source*. the current location is inside the root user's notifications page
