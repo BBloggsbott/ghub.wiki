@@ -8,6 +8,12 @@
 * [`exit`](#EXIT)
 * [`help`](#HELP)
 
+The following commands are available only if installed from source. They will be added to the `pip` copy in the next version release.
+* [`star`](#STAR)
+* [`unstar`](#UNSTAR)
+* [`watch`](#WATCH)
+* [`unwatch`](#UNWATCH)
+
 ## REAUTHORIZE
 The `reauthorize` command performs the OAuth procedure again.
 
@@ -28,8 +34,11 @@ The `cd` command is used to navigate through GitHub. Its usage depends on the cu
 |**any context**|`cd ..`|Go to the precious location|
 |**any context**|`cd`|Go to the profile of the logged-in user|
 
+A new user tab is available if installed from source (will be added to the `pip` copy soon) called notifications. This is available only for the root user. It changes the context to `notifications.
+
 ## LS
-The `ls command is used to list all the items in the current location.
+The `ls` command is used to list all the items in the current location.<br>
+*If used in the newly added `notifications` context, it will list all the unread notifications.*
 
 ## CAT
 The `cat` command can be used only in the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context). It is used to show the contents of a file.<br>
@@ -39,6 +48,30 @@ Usage: `cat <filename>`
 This command is used to clone a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
 In **any context** it can be used as `clone <repo_fullname> <clone_dir>` (ex: `clone BBloggsbott/ghub ~/gitClones`). This will clone the repo to the `clone_dir`.<br>
 In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `clone <clone_dir>` it will clone the current repo to the `clone_dir`.
+
+## STAR
+*Available only if installed from source*<br>
+The command is used to star a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
+In **any context** it can be used as `star <repo_fullname>` (ex: `star BBloggsbott/ghub`).<br>
+In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `star` it will star the current repo.
+
+## UNSTAR
+*Available only if installed from source*<br>
+The command is used to unstar a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
+In **any context** it can be used as `unstar <repo_fullname>` (ex: `unstar BBloggsbott/ghub`).<br>
+In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `unstar` it will unstar the current repo.
+
+## WATCH
+*Available only if installed from source*<br>
+The command is used to watch a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
+In **any context** it can be used as `watch <repo_fullname>` (ex: `watch BBloggsbott/ghub`).<br>
+In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `watch` it will watch the current repo.
+
+## UNWATCH
+*Available only if installed from source*<br>
+The command is used to unwatch a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
+In **any context** it can be used as `unwatch <repo_fullname>` (ex: `unwatch BBloggsbott/ghub`).<br>
+In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `unwatch` it will unwatch the current repo.
 
 ## CLEAR
 This command is used to clear the GHub's screen. Similar to `clear` in Linux and `cls` in Windows.
