@@ -8,7 +8,7 @@
 * [`unstar`](#UNSTAR)
 * [`watch`](#WATCH)
 * [`unwatch`](#UNWATCH)
-* [`fork`](#FORK) *This command is available only if installed from source*
+* [`fork`](#FORK)
 * [`clear`](#CLEAR)
 * [`exit`](#EXIT)
 * [`help`](#HELP)
@@ -83,7 +83,6 @@ In **any context** it can be used as `unwatch <repo_fullname>` (ex: `unwatch BBl
 In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `unwatch` it will unwatch the current repo.
 
 ## FORK
-*This command is available only if installed from source*<br>
 The command is used to fork a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
 In **any context** it can be used as `fork <repo_fullname>` (ex: `fork BBloggsbott/ghub`).<br>
 In the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context), it can also be used as `fork` it will unwatch the current repo.
