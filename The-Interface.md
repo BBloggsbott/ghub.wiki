@@ -20,3 +20,7 @@ GHub has the following contexts:
 * `following` - the current location is in a user's following tab
 * `repo` - the current location is inside a repository
 * `notifications` - the current location is inside the root user's notifications page
+* `issues` - the current location is inside a repository's issues tab
+* `pull_requests` - the current location is inside a repository's pull requests tab
+* `issue` - the current location is inside an issue
+* `pull_request` - the current location is inside a pull request
