@@ -24,6 +24,8 @@ The `cd` command is used to navigate through GitHub. Its usage depends on the cu
 |root|`cd <user_tab>`|Go to a user's tab (ex: repos, stars, followers, following)|
 |user|`cd <user_tab>`|Go to a user's tab (ex: repos, stars, followers, following)|
 |repos|`cd <repo_name>`|Go to a repository|
+|repo|`cd issues`|Go to the issues tab of the repo|
+|repo|`cd pull_requests`|Go to the pull requests tab of the repo|
 |repo|`cd <dir_name>`|Go to a directory in a repository|
 |stars|`cd <repo_name>`|Go to a repository|
 |followers|`cd <username>`|Go to a user's profile who is following the current user|
@@ -41,8 +43,19 @@ The `ls` command is used to list all the items in the current location.<br>
 *If used in the newly added `notifications` context, it will list all the unread notifications.*
 
 ## CAT
-The `cat` command can be used only in the `repo` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context). It is used to show the contents of a file.<br>
-Usage: `cat <filename>`
+The `cat` command can be used only in the `repo`, `issue`, `pull_request` [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
+
+|Context|Usage|Action|
+|---|---|---|
+|`repo`|`cat <filename>`|Show the contents of the file|
+|`issue`|`cat`|Show info on the issue|
+|`issue`|`cat comment`|Show the comments in the issue|
+|`issue`|`cat events`|Show the events in the issue|
+|`pull_request`|`cat`|Show info on the pull request|
+|`pull_request`|`cat comments`|Show the comments in the pull request|
+|`pull_request`|`cat commits`|Show the commits in the pull request|
+|`pull_request`|`cat events`|Show the events in the pull request|
+
 
 ## CLONE
 This command is used to clone a repo. Its usage depends on the [context](https://github.com/BBloggsbott/ghub/wiki/The-Interface#Context).<br>
