@@ -1,5 +1,7 @@
 # Installation
 
+**GHub** depends on [`less`](http://www.greenwoodsoftware.com/less/download.html). Make sure you have that installed before running GHub.
+
 ## Install from PyPI
 To install GHub from PyPI, run the following command.
 ```bash
